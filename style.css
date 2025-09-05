@@ -1,0 +1,41 @@
+/* 整个窗口背景 */
+window {
+    background-color: lightblue;
+}
+
+/* 搜索框样式 */
+entry#search_entry {
+    font-size: 16px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #888;
+    margin-bottom: 5px;
+}
+
+/* ListBox 的行样式 */
+listbox row {
+    padding: 5px 10px;
+}
+
+/* 鼠标悬停行高亮 */
+listbox row:selected {
+    background-color: #3399ff;
+    color: white;
+    border-radius: 4px;
+}
+
+/* Label 样式 */
+label {
+    font-size: 14px;
+}
+
+/* 滚动条样式 */
+scrollbar {
+    background-color: #ddd;
+    border-radius: 4px;
+}
+
+scrollbar slider {
+    background-color: #888;
+    border-radius: 4px;
+}
